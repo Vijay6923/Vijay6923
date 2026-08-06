@@ -13,7 +13,7 @@
 
 - 📝 I regularly write articles on [https://hashnode.com/@Vijay2023](https://hashnode.com/@Vijay2023)
 
-- 📫 How to reach me **vijay.sot010128@pwioi.com**
+- 📫 How to reach me **kumarviju2468@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
