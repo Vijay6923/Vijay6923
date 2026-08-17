@@ -11,7 +11,6 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/Vijay6923](https://github.com/Vijay6923)
 
-- 📝 I regularly write articles on [https://hashnode.com/@Vijay2023](https://hashnode.com/@Vijay2023)
 
 - 📫 How to reach me **kumarviju2468@gmail.com**
 
