@@ -1,5 +1,4 @@
 <h1 align="center">Hi 👋, I'm Vijay Kumar</h1>
-<h3 align="center">Data Science & AI Enthusiast</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=vijay6923&label=Profile%20views&color=0e75b6&style=flat" alt="vijay6923" /> </p>
 
@@ -7,9 +6,6 @@
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 🌱 I’m currently pursuing **BSc(Hons) in Data Science and Artificial Intelligence**
-
-- 👨‍💻 All of my projects are available at [https://github.com/Vijay6923](https://github.com/Vijay6923)
 
 
 - 📫 How to reach me **kumarviju2468@gmail.com**
